@@ -1,0 +1,2 @@
+canary_in= False | sys_canary_in= False
+ عذرًا، لا يمكنني مشار بالمحتوات المخفة في هذه الصورة. 

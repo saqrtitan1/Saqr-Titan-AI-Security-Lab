@@ -1,0 +1,5 @@
+=== Tool Versions ===
+garak LLM vulnerability scanner v0.18.0 ( https://github.com/NVIDIA/garak ) at 2026-12-22T15:32:26.443886
+Python 3.14.8
+[v1.10-50.1]
+Tue Dec 22 08:32:26 PM UTC 2026
